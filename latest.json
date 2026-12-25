@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "tag": "v1.0.0",
+  "publishedAt": "2026-12-25T15:04:17+08:00",
+  "notes": "首次发布：自然语言只读盯梢、存储治理、功能教学引导",
+  "assets": {
+    "darwin-arm64": {
+      "file": "pokeAFK-Launcher-macOS-arm64",
+      "sha256": "733dce1ac63363104bd3467f18f5fd8dec39ef3b7a123487c15521b9a04a9976",
+      "size": 7699858
+    },
+    "windows-amd64": {
+      "file": "pokeAFK-Launcher-Windows-x64.exe",
+      "sha256": "57d359ed85eaaf2ff4a09baa3b291fa9689bd18815e340ab7e66236a905c6979",
+      "size": 8110080
+    },
+    "linux-amd64": {
+      "file": "pokeAFK-Launcher-Linux-x64",
+      "sha256": "9f3f136b106551680d536acf2ed148533ee00df96e4e996f72be8e99de8eb74a",
+      "size": 7852184
+    }
+  }
+}

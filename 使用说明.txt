@@ -1,0 +1,11 @@
+pokeAFK 通用登陆器（macOS Apple Silicon）
+
+1. 解压后双击 pokeAFK-Launcher-macOS-arm64。
+2. 若系统提示“无法验证开发者”：右键点击程序 → 打开 → 仍要打开；
+   或在终端执行：xattr -d com.apple.quarantine pokeAFK-Launcher-macOS-arm64
+3. 程序会在本机启动管理页并自动打开浏览器；数据目录默认在程序同级的 pokeafk-launcher-data/。
+4. 首次打开会显示功能引导，可跟随学习账号多开、交易行自然语言只读盯梢与存储治理。
+5. 安全提示：盯梢严格只读，不会自动买卖；请勿使用 VPN/代理，遵守游戏规则。
+
+仅支持 Apple Silicon（M1/M2/M3/M4）；Intel Mac 暂不支持。
+下载与校验和：https://github.com/gust2020ccc/pokeafk-releases/releases/latest
