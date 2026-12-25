@@ -1,23 +1,23 @@
 {
-  "version": "1.1.0",
-  "tag": "v1.1.0",
-  "publishedAt": "2026-12-25T15:43:14+08:00",
-  "notes": "盯梢优先界面：交易行套利/策略引擎默认折叠为高级交易功能（需风险确认）；版本号与可复现构建修正",
+  "version": "1.2.0",
+  "tag": "v1.2.0",
+  "publishedAt": "2026-12-25T21:11:22+08:00",
+  "notes": "交易行消息主题化订阅：普通模式按 topic 展示用户消息，全量消息大盘归入独立开发者模式；与高级交易功能互不联动",
   "assets": {
     "darwin-arm64": {
       "file": "pokeAFK-Launcher-macOS-arm64",
-      "sha256": "5dba7b585e39a990ce3db21a8758d675f1d2adcf94224b71506aba31a4f62dd0",
-      "size": 7699858
+      "sha256": "e42ab53d7ac8374d4941257cf45ce5dc89f0adbcd1dffe7362129dd859d7d9e2",
+      "size": 7733810
     },
     "windows-amd64": {
       "file": "pokeAFK-Launcher-Windows-x64.exe",
-      "sha256": "9ae4b99478abd99b5ab4dca014305a392b6886642a091b805eca33cd2a3c787b",
-      "size": 8113664
+      "sha256": "e595d0970351a5d458277d8630295bb7aa426878a6b92e3bb92b691e4d330683",
+      "size": 8149504
     },
     "linux-amd64": {
       "file": "pokeAFK-Launcher-Linux-x64",
-      "sha256": "db52c0ec5dfc9dc83de5a39f360286f479fa6dd11c3e4a5e98d7d0ca001f240e",
-      "size": 7856280
+      "sha256": "9555298bf692d28a085cdf66107d43b62950721cceb4eb717210aa3c5fc874f3",
+      "size": 7893144
     }
   }
 }
