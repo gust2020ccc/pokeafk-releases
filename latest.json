@@ -1,23 +1,23 @@
 {
-  "version": "1.3.0",
-  "tag": "v1.3.0",
-  "publishedAt": "2026-12-30T07:37:29+08:00",
-  "notes": "本地聚焦搜索（⌘K / Ctrl+K 命令面板）：本地检索功能/账号/盯梢规则/道具/宝可梦/性格，知识库结果可一键填入盯梢输入框",
+  "version": "1.3.1",
+  "tag": "v1.3.1",
+  "publishedAt": "2026-12-30T07:49:33+08:00",
+  "notes": "聚焦搜索更正为账号快捷启动（类似 Spotlight 启动 App）：输入账号名回车直接启动该账号浏览器窗口",
   "assets": {
     "darwin-arm64": {
       "file": "pokeAFK-Launcher-macOS-arm64",
-      "sha256": "36c49a8a2ee396405806ba4326a1f51a9c36045c7b15f0ec6f4b33da92b34fd7",
-      "size": 7767234
+      "sha256": "907b48682842542f5e4b1af273372328dff45613be8a312fa2d6e64a48eadb3f",
+      "size": 7750322
     },
     "windows-amd64": {
       "file": "pokeAFK-Launcher-Windows-x64.exe",
-      "sha256": "d447842b5e971734c292f1af347d37c4f0b2b4a3bc0ff9028bfdcf512bff337e",
-      "size": 8187392
+      "sha256": "2c1b66dc98106c6502f51dbdf17707b86b77c97813dc7d3ff43c376fc8b29ff1",
+      "size": 8162304
     },
     "linux-amd64": {
       "file": "pokeAFK-Launcher-Linux-x64",
-      "sha256": "ddb2cfcd45d154c299ae66c13735d8c7b3a37ec9ab6d0b5e0d1ce97bf0bcd34f",
-      "size": 7930008
+      "sha256": "a42db74ee6ff8a740aef01f2eb4c13ce73aa9385e4369bf170a8b7e7b84bf9f9",
+      "size": 7905432
     }
   }
 }
