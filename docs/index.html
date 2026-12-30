@@ -101,7 +101,7 @@
 
 <main id="top">
   <section class="wrap hero">
-    <div class="badge"><span class="dot"></span><span id="verBadge">最新版 v1.3.1</span><span id="verDate">· 2026-12-30</span></div>
+    <div class="badge"><span class="dot"></span><span id="verBadge">最新版 v1.4.0</span><span id="verDate">· 2026-12-30</span></div>
     <h1>多开更稳，<span>盯梢更聪明</span></h1>
     <p class="sub">pokeAFK 通用登陆器：独立浏览器配置多开与自动续登、自然语言交易行只读盯梢、存储体积治理、软件内功能引导。单文件运行，数据留在本机。</p>
     <div class="chips">
@@ -111,7 +111,7 @@
       <span class="chip">存储治理 · 不误删登录态</span>
       <span class="chip">盯梢优先界面</span>
       <span class="chip">消息主题订阅 · 开发者模式</span>
-      <span class="chip">本地聚焦搜索 ⌘K</span>
+      <span class="chip">macOS 应用 · Spotlight 启动</span>
       <span class="chip">8 步功能引导</span>
     </div>
 
@@ -127,10 +127,10 @@
       <div class="dl">
         <div class="top">
           <span class="osicon"><svg viewBox="0 0 24 24" fill="#d8e4ff"><path d="M16.4 12.8c0-2.2 1.8-3.3 1.9-3.4-1-1.5-2.6-1.7-3.2-1.7-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.3 2.9 2.3 1.2 0 1.6-.7 3.1-.7 1.4 0 1.8.7 3 .7 1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6-.1 0-2.8-1.1-2.8-4Zm-2.2-6.6c.6-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.1 1.8-1 2.9 1.1.1 2.2-.6 2.8-1.4Z"/></svg></span>
-          <div><h3>macOS（Apple Silicon）</h3><div class="meta">M1–M4 · 约 7.3 MB · zip</div></div>
+          <div><h3>macOS（Apple Silicon）</h3><div class="meta">M1–M4 · .app 应用包 · 约 4 MB</div></div>
         </div>
-        <a class="btn" href="https://github.com/gust2020ccc/pokeafk-releases/releases/latest/download/pokeAFK-Launcher-macOS-arm64.zip">下载 macOS 版</a>
-        <p class="hint">解压后双击；首次若提示未验证开发者：右键 → 打开 → 仍要打开。</p>
+        <a class="btn" href="https://github.com/gust2020ccc/pokeafk-releases/releases/latest/download/pokeAFK-Launcher-macOS-arm64.app.zip">下载 macOS 版（.app）</a>
+        <p class="hint">解压后把「pokeAFK 登陆器.app」拖入「应用程序」；之后在聚焦搜索（⌘Space）输入 pokeAFK 登陆器 回车启动。首次若提示未验证开发者：右键 App → 打开。</p>
       </div>
       <div class="dl">
         <div class="top">
@@ -152,7 +152,7 @@
 
   <section class="wrap section" id="features">
     <h2>本版亮点</h2>
-    <p class="lead">v1.3.1 聚焦搜索更正为「账号快捷启动」（类似 Spotlight 启动 App）：输入账号名回车直接打开该账号浏览器窗口；v1.2.0 起消息按 topic 订阅、全量消息归入独立开发者模式，交易行套利默认折叠为「高级交易功能」。</p>
+    <p class="lead">v1.4.0 提供标准 macOS 应用包（pokeAFK 登陆器.app）：安装到「应用程序」后可在聚焦搜索（⌘Space）直接搜索打开；数据目录迁至 ~/Library/Application Support/pokeAFK 并自动迁移旧数据；此前误加的内部搜索面板已移除。</p>
     <div class="cards">
       <div class="card">
         <span class="tag">只读 · 不自动买卖</span>
@@ -177,7 +177,7 @@
     <h2>快速开始</h2>
     <p class="lead">下载即用，无需安装运行环境。</p>
     <div class="steps">
-      <div class="step"><b><span class="num">1</span> 下载并运行</b><p>选择对应平台下载；Windows 双击 exe，macOS 解压后双击，Linux 解压后终端运行。</p></div>
+      <div class="step"><b><span class="num">1</span> 下载并运行</b><p>Windows 双击 exe；macOS 解压后把 App 拖入「应用程序」，用聚焦搜索打开；Linux 解压后终端运行。</p></div>
       <div class="step"><b><span class="num">2</span> 跟随引导</b><p>首次打开自动弹出功能引导，约 1 分钟了解盯梢与存储；可点跳过或顶部「引导」重播。</p></div>
       <div class="step"><b><span class="num">3</span> 添加账号</b><p>在账号管理添加游戏账号并点启动；首次可能需要手动完成人机验证/邮箱验证码，之后自动续登。</p></div>
       <div class="step"><b><span class="num">4</span> 开始盯梢</b><p>进入交易行页签，输入想盯的商品点「解析预览」→「添加盯梢」；命中后通知中心与 QQ 提醒。</p></div>
@@ -203,7 +203,7 @@
       <details open><summary>为什么 macOS 提示“无法验证开发者”？</summary><p>当前二进制未做 Apple 开发者签名与公证。右键点击程序 → 打开 → 仍要打开即可；或在终端执行 <code>xattr -d com.apple.quarantine pokeAFK-Launcher-macOS-arm64</code>。仅支持 Apple Silicon（M1–M4）。</p></details>
       <details><summary>数据会上传吗？</summary><p>不会。账号配置、盯梢规则、事件与报告都保存在本机数据目录 <code>pokeafk-launcher-data/</code>；软件不提供云端账号或数据上传。QQ 通知只在你配置并开启后由本机发送到指定群。</p></details>
       <details><summary>盯梢会自动买东西吗？</summary><p>不会。盯梢严格只读，只查询盘口与市场行情，不发送买入/上架/改价/撤单指令，也不会接入自动购买模块。请勿重新开启实盘自动购买，存在市场封锁风险。</p></details>
-      <details open><summary>聚焦搜索怎么用？</summary><p>任意页面点顶部「搜索」或按 <code>⌘K</code>（macOS）/ <code>Ctrl+K</code>（Windows/Linux）打开；输入账号备注名、游戏账号或说明筛选账号（空输入列出全部），<code>↑</code>/<code>↓</code> 选择，<code>Enter</code> 直接启动该账号的浏览器窗口（类似 Spotlight 启动 App）；运行中的账号会切到账号页并高亮卡片。纯本地操作，不联网、不上传、不触发交易。</p></details>
+      <details open><summary>如何在 macOS 聚焦搜索里打开登陆器？</summary><p>下载 macOS 版 <code>pokeAFK-Launcher-macOS-arm64.app.zip</code>，解压后把 <code>pokeAFK 登陆器.app</code> 拖入「应用程序」；之后按 <code>⌘Space</code> 打开聚焦搜索，输入 <code>pokeAFK 登陆器</code> 或 <code>pokeAFK</code>，回车即可像普通 App 一样启动。数据放在 <code>~/Library/Application Support/pokeAFK</code>；首次启动会自动迁移旧 <code>pokeafk-launcher-data</code>，保留原目录。也可以用终端运行 <code>curl -fsSL https://raw.githubusercontent.com/gust2020ccc/pokeafk-releases/main/install.sh | sh</code> 自动安装到「应用程序」。</p></details>
       <details open><summary>交易行消息是怎么展示的？普通用户需要开开发者模式吗？</summary><p>v1.2.0 起消息按 topic 组织订阅：普通模式「消息与通知」只展示盯梢命中、通知、报告、连接与 QQ 等用户相关消息，不再平铺全量原始事件，也不展示交易/只读请求明细。全量消息大盘（所有 topic、原始 payload、topic/类型筛选、暂停/继续、清空、导出）只在右上角「开发者模式」开启后显示；它默认关闭、需确认风险，与「高级交易功能」是两个独立开关，普通用户无需开启。</p></details>
       <details open><summary>为什么交易行里看不到盘口、策略参数或库存？</summary><p>v1.1.0 起交易行默认进入「盯梢优先模式」，只展示只读盯梢、通知与 QQ 设置。盘口、策略参数、库存挂单、报告、日志与引擎启停属于交易行套利实验功能（曾因自动购买导致账号被市场封锁），默认折叠隐藏；如确需使用，点右上角「高级交易功能」并确认风险即可展开，随时可点「退出高级模式」收回。开发者模式与高级交易功能互不联动。</p></details>
       <details><summary>如何升级到新版本？</summary><p>当前尚未内置自动更新：到本页或 Releases 下载新版，替换旧程序文件即可，<code>pokeafk-launcher-data/</code> 数据目录保留。自动更新会在后续版本提供。</p></details>
