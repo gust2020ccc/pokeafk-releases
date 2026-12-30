@@ -1,23 +1,28 @@
 {
-  "version": "1.3.1",
-  "tag": "v1.3.1",
-  "publishedAt": "2026-12-30T07:49:33+08:00",
-  "notes": "聚焦搜索更正为账号快捷启动（类似 Spotlight 启动 App）：输入账号名回车直接启动该账号浏览器窗口",
+  "version": "1.4.0",
+  "tag": "v1.4.0",
+  "publishedAt": "2026-12-30T08:10:42+08:00",
+  "notes": "macOS 标准 .app 应用包（pokeAFK 登陆器.app）：安装到 /Applications，可在 Spotlight 聚焦搜索直接搜索打开；数据目录迁至 ~/Library/Application Support/pokeAFK 并自动迁移旧数据；移除软件内 ⌘K 搜索面板",
   "assets": {
     "darwin-arm64": {
       "file": "pokeAFK-Launcher-macOS-arm64",
-      "sha256": "907b48682842542f5e4b1af273372328dff45613be8a312fa2d6e64a48eadb3f",
-      "size": 7750322
+      "sha256": "f7c7a8e486b0f992bb62362b1e9a6efcf940bc971ba781bd6a1e6a5d3b46cde3",
+      "size": 7733874
     },
     "windows-amd64": {
       "file": "pokeAFK-Launcher-Windows-x64.exe",
-      "sha256": "2c1b66dc98106c6502f51dbdf17707b86b77c97813dc7d3ff43c376fc8b29ff1",
-      "size": 8162304
+      "sha256": "76223c8a620b693857696db0770cf9a0a198c15db96f00a04b54a35abd59ac26",
+      "size": 8150016
     },
     "linux-amd64": {
       "file": "pokeAFK-Launcher-Linux-x64",
-      "sha256": "a42db74ee6ff8a740aef01f2eb4c13ce73aa9385e4369bf170a8b7e7b84bf9f9",
-      "size": 7905432
+      "sha256": "12337af5af16d75ef7402f16e9645596dc5527ebb72dcfc1749a1753d30c51a3",
+      "size": 7893144
+    },
+    "darwin-arm64-app": {
+      "file": "pokeAFK-Launcher-macOS-arm64.app.zip",
+      "sha256": "678b5e03aee54a5f742b279dac0cc704f642afbbf1553ef939c8538c1b96e35e",
+      "size": 4240286
     }
   }
 }
